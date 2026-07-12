@@ -1,0 +1,134 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+body{
+    background:#eef3f9;
+}
+
+/* Header */
+
+header{
+    background:#0d6efd;
+    color:white;
+    text-align:center;
+    padding:20px;
+    box-shadow:0 4px 10px rgba(0,0,0,.2);
+}
+
+header h1{
+    font-size:34px;
+}
+
+header p{
+    margin-top:8px;
+    font-size:18px;
+}
+
+/* Main Layout */
+
+.container{
+    display:flex;
+    gap:30px;
+    padding:30px;
+}
+
+/* Video */
+
+.video-section{
+    flex:2;
+    background:white;
+    padding:20px;
+    border-radius:15px;
+    box-shadow:0 5px 15px rgba(0,0,0,.15);
+}
+
+.video-section h2{
+    margin-bottom:15px;
+    color:#0d6efd;
+}
+
+.video-section img{
+    width:100%;
+    border-radius:10px;
+    border:3px solid #ddd;
+}
+
+/* Statistics */
+
+.stats-section{
+    flex:1;
+    display:flex;
+    flex-direction:column;
+    gap:20px;
+}
+
+.card{
+    color:white;
+    padding:25px;
+    border-radius:15px;
+    text-align:center;
+    box-shadow:0 5px 15px rgba(0,0,0,.2);
+    transition:.3s;
+}
+
+.card:hover{
+    transform:translateY(-5px);
+}
+
+.card h3{
+    font-size:22px;
+    margin-bottom:10px;
+}
+
+.card h1{
+    font-size:42px;
+}
+
+.total{
+    background:#0d6efd;
+}
+
+.occupied{
+    background:#dc3545;
+}
+
+.available{
+    background:#198754;
+}
+
+.percentage{
+    background:#fd7e14;
+}
+
+/* Footer */
+
+footer{
+    background:#222;
+    color:white;
+    text-align:center;
+    padding:20px;
+    margin-top:20px;
+}
+
+#clock{
+    margin-bottom:8px;
+}
+
+/* Mobile */
+
+@media(max-width:900px){
+
+.container{
+    flex-direction:column;
+}
+
+.video-section,
+.stats-section{
+    width:100%;
+}
+
+}

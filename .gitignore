@@ -1,0 +1,7 @@
+__pycache__/
+*.pyc
+
+yolov8n.pt
+output.mp4
+
+parking_data.json

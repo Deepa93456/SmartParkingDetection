@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Smart Parking Detection Dashboard</title>
+
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+
+<header>
+    <h1>🚗 Smart Parking Detection Dashboard</h1>
+    <p>AI-Based Parking Monitoring System using YOLOv8</p>
+</header>
+
+<div class="container">
+
+    <div class="video-section">
+        <h2>🎥 Live Parking Video</h2>
+
+        <img src="{{ url_for('video') }}" alt="Parking Video">
+    </div>
+
+    <div class="stats-section">
+
+        <div class="card total">
+            <h3>🅿 Total Slots</h3>
+            <h1 id="total">5</h1>
+        </div>
+
+        <div class="card occupied">
+            <h3>🔴 Occupied</h3>
+            <h1 id="occupied">0</h1>
+        </div>
+
+        <div class="card available">
+            <h3>🟢 Available</h3>
+            <h1 id="available">5</h1>
+        </div>
+
+        <div class="card percentage">
+            <h3>📈 Occupancy</h3>
+            <h1 id="percentage">0%</h1>
+        </div>
+
+    </div>
+
+</div>
+
+<footer>
+    <h3 id="clock"></h3>
+    <p>© 2026 Smart Parking Detection using YOLOv8 & Flask</p>
+</footer>
+
+<script src="{{ url_for('static', filename='script.js') }}"></script>
+
+</body>
+</html>
